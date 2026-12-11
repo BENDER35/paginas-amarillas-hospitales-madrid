@@ -1,0 +1,7 @@
+dist/
+java/*.class
+dotnet/*/bin/
+dotnet/*/obj/
+*.jar
+*.exe
+/tmp/
