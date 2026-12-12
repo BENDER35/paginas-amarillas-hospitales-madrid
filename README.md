@@ -112,3 +112,20 @@ Guarda en UTF-8 y listo: las dos versiones lo verán al instante. Ver la guía �
 
 MIT — ver `LICENSE`. Proyecto ciudadano de ayuda; no es un producto oficial de la
 Comunidad de Madrid ni del SERMAS. Marcas y nombres institucionales pertenecen a sus titulares.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`paginas-amarillas-hospitales-madrid.sh`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/paginas-amarillas-hospitales-madrid.cmd` / `windows/paginas-amarillas-hospitales-madrid.ps1`, o el proyecto .NET: `dotnet/PaginasAmarillasHospitalesMadrid/PaginasAmarillasHospitalesMadrid.csproj` | `powershell -ExecutionPolicy Bypass -File windows\paginas-amarillas-hospitales-madrid.ps1 --list` · `windows\paginas-amarillas-hospitales-madrid.cmd` |
+| Android (APK) | `android/paginas-amarillas-hospitales-madrid.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/paginas-amarillas-hospitales-madrid.sh` | `bash termux/paginas-amarillas-hospitales-madrid.sh --install` · `bash termux/paginas-amarillas-hospitales-madrid.sh --list` · `bash termux/paginas-amarillas-hospitales-madrid.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/paginas-amarillas-hospitales-madrid · GitLab: https://gitlab.com/BENDER_5000/paginas-amarillas-hospitales-madrid
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
